@@ -19,16 +19,6 @@
 
 ---
 
-## Microfrontends and nested pages
-
-Requires Chrome 119+. Element inspection supports regular pages, open and closed Shadow DOM, same-origin and cross-origin iframes, and mixed nesting. Real-framework regression tests cover Wujie normal/degraded/keep-alive/multiple-app modes, qiankun strict style isolation, and micro-app Shadow DOM and iframe sandbox configurations.
-
-Child documents execute selection, edits and undo locally, with a single editor in the main page. Supported actions include Chinese text input, styles, images, icons, deletion, parent selection and change exports with container paths. Refresh the target page after installing or updating the extension.
-
-Browser restrictions may prevent injection into some frames. Canvas internals, pseudo-elements and native browser controls are outside editable DOM. Business form fields and rich-text editors retain inspection, style and requirement-description actions. Deletion records require manual confirmation; node state lost across navigation is not recreated as a supposedly lossless undo.
-
-See the [implementation and validation notes (Chinese)](./docs/元素选择跨容器适配方案.md). This compatibility statement covers element operations, not complete child-app network or console capture.
-
 ## Demo
 
 <div align="center">
